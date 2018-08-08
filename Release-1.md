@@ -1,7 +1,7 @@
 # Version 1.0 - 2018-08-08
 
-* Backend Server:
-* Command Line Interface:
+* Backend Server: [https://github.com/lgblaumeiser/ProjectTimeManager/releases/download/release-1.0.0/ptm_rest-1.0.0.jar](https://github.com/lgblaumeiser/ProjectTimeManager/releases/download/release-1.0.0/ptm_rest-1.0.0.jar)
+* Command Line Interface: [https://github.com/lgblaumeiser/ProjectTimeManager/releases/download/release-1.0.0/ptm_cli-1.0.0.jar](https://github.com/lgblaumeiser/ProjectTimeManager/releases/download/release-1.0.0/ptm_cli-1.0.0.jar)
 
 ## Open Source Dependencies
 ### Command Line Interface
