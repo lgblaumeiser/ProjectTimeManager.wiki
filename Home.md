@@ -8,8 +8,9 @@
 * Download the two jars mentioned in the release description
 * Run the ptm_rest jar with a simple java -jar ...
 * The backend starts on localhost:8080. This is the preconfigured address in the client
-* Servername and port can be changed with ptm.host and ptm.port environment variables
+* Servername and port can be changed with ${ptm.host} and ${ptm.port} environment variables
 * Run the CLI jar with the command you wish
+* The data is stored in ${user.home}/.ptm folder
 
 ## Command line interface commands
 Usage: java -jar ptm_cli...jar [options] [command] [command options]
