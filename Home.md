@@ -2,7 +2,7 @@
 
 ## Releases
 
-* [Version 1.0 2018-08-08](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1)
+* [Version 1.0](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1) - 2018-08-08
 
 ## Installation
 * Download the two jars mentioned in the release description
