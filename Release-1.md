@@ -2,6 +2,14 @@
 
 Download from: [https://github.com/lgblaumeiser/ProjectTimeManager/releases/tag/release-1.0.0](https://github.com/lgblaumeiser/ProjectTimeManager/releases/tag/release-1.0.0)
 
+## Installation
+* Download the two jars mentioned in the release description
+* Run the ptm_rest jar with a simple java -jar ...
+* The backend starts on localhost:8080. This is the preconfigured address in the client
+* Servername and port can be changed with ${ptm.host} and ${ptm.port} environment variables
+* Run the CLI jar with the command you wish
+* The data is stored in ${user.home}/.ptm folder
+
 ## Open Source Dependencies
 ### Command Line Interface
 * org.apache.httpcomponents:httpclient:4.5.6 : Apache 2.0
