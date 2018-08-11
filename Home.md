@@ -4,7 +4,7 @@
 
 * [Version 1.0](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1) - 2018-08-08
 
-Upcoming
+### Upcoming
 * [Version 1.1](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1.1) - tbd
 
 ## Installation
