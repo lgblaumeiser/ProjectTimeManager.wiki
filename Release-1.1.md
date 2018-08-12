@@ -1,6 +1,6 @@
-# Version 1.1 - tbd
+# Version 1.1 - 2018-08-12
 
-Download from: tbd
+Download from: [https://github.com/lgblaumeiser/ProjectTimeManager/releases/tag/release-1.1.0](https://github.com/lgblaumeiser/ProjectTimeManager/releases/tag/release-1.1.0)
 
 ## Open Source Dependencies
 
