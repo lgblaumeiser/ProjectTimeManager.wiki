@@ -25,4 +25,6 @@ Download from: [https://github.com/lgblaumeiser/ProjectTimeManager/releases/tag/
     org.springframework.boot:spring-boot-starter-thymeleaf
     org.springframework.boot:spring-boot-devtools
     org.springframework.boot:spring-boot-starter-data-mongodb
-    com.fasterxml.jackson.datatype:jackson-datatype-jsr310 All spring related dependencies are defined in parent based on version 2.0.4, all the stuff here under Apache 2.0 license
+    com.fasterxml.jackson.datatype:jackson-datatype-jsr310
+
+All spring related dependencies are defined in parent based on version 2.0.4, all the stuff here under Apache 2.0 license
