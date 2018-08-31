@@ -68,7 +68,8 @@ Test Dependencies:
   SPDX-License-Identifier: BSD-2-Clause
   Reference: https://mvnrepository.com/artifact/org.hamcrest/hamcrest-core
 
-=================================================================================
+
+***
 
 Dependencies of "de.lgblaumeiser:ptm_rest"
 
