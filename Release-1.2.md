@@ -38,8 +38,8 @@ Please read license texts on this page: https://spdx.org/licenses/
 
 Dependencies of "de.lgblaumeiser:datamanager"
 
-* com.fasterxml.jackson.core:jackson-databind.2.9.6
-  SPDX-License-Identifier: Apache-2.0
+* com.fasterxml.jackson.core:jackson-databind.2.9.6  
+  SPDX-License-Identifier: Apache-2.0  
   Reference: https://mvnrepository.com/artifact/com.fasterxml.jackson.core/jackson-databind
   
 * com.fasterxml.jackson.core:jackson-annotations:2.9.6
