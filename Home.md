@@ -5,11 +5,12 @@
 * [Version 1.0](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1) - 2018-08-08
 * [Version 1.1](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1.1) - 2018-08-12
 * [Version 1.2](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1.2) - 2018-08-31
+* [Version 1.3](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1.3) - 2018-12-03
 
 ## Installation
 
 * Prerequisite: You need a docker and docker-compose installed in a quite recent version
-* Download the ptm_1.2.zip file from the release page above and unzip it to a folder
+* Download the ptm_1.3.zip file from the release page above and unzip it to a folder
 * Go inside the folder and run the install.sh script, the script will copy the files to an installation folder,
 convert the data if wished and restores the data using the restore feature
 * You need to re source your shell, to ensure all variables reset properly
