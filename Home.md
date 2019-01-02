@@ -6,14 +6,20 @@
 * [Version 1.1](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1.1) - 2018-08-12
 * [Version 1.2](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1.2) - 2018-08-31
 * [Version 1.3](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1.3) - 2018-12-03
+* [Version 1.4](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1.4) - 2019-01-02
 
 ## Installation
 
 * Prerequisite: You need a docker and docker-compose installed in a quite recent version
-* Download the ptm_1.3.zip file from the release page above and unzip it to a folder
-* Go inside the folder and run the install.sh script, the script will copy the files to an installation folder,
-convert the data if wished and restores the data using the restore feature
-* You need to re source your shell, to ensure all variables reset properly
+* Download the ptm_1.4.zip file from the release page above and unzip it to a folder
+* Go inside the folder and run the install.sh script, the script will copy the files to an installation folder, and, if selected, restores the data using the restore feature
+* You need to re-source your shell, to ensure all variables are reset properly
+
+## The HTML overview app
+
+The overview app can be reached under http://localhost:27727/overview to show the booking data for today. If you want to see the data of a prior day, use http://localhost:27727/overview/yyyy-MM-dd. The url depends on the server where you have started the backend, here assumed the localhost and of course on the port you selected, here the standard port of the docker_compose deployment.
+
+The HTML overview app shows the booking data of the selected day and runs the project analysis on the day. In addition, the app shows the Project and Hour Analysis of the month and lists all activities. There is no interaction with the shown data, it is read only information.
 
 ## Command line interface commands
 
@@ -50,19 +56,20 @@ Usage: ptm [options] [command] [command options]
     add_booking(ab)      Add a new booking
       Usage: add_booking(ab) [options]
         Options:
+          -d, --day
+            Optional day for booking, either a iso date format or -<days>
+            Default: <today>
+          -u, --user
+            User for which time frame is booked
+            Default: <current user>
         * -a, --activity
             Activity id of the bookings activity
-          -c, --comment
-            Comment on booked time frame
-          -d, --day
-            Optional day for booking
-            Default: <today>
-          -e, --endtime
-            End time of the booked time frame
         * -s, --starttime
             Start time of the booked time frame
-        * -u, --user
-            User for which time frame is booked
+          -e, --endtime
+            End time of the booked time frame
+          -c, --comment
+            Comment on booked time frame
 
     delete_booking(db)      Delete an existing booking
       Usage: delete_booking(db) [options]
@@ -70,25 +77,36 @@ Usage: ptm [options] [command] [command options]
         * -b, --booking
             Booking id of the booking to end
 
-    change_booking(cb)      Add an end time to an existing booking
+    change_booking(cb)      Changes properties of an existing booking
       Usage: change_booking(cb) [options]
         Options:
-          -a, --activity
-            Activity id of the bookings activity
         * -b, --booking
             Booking id of the booking to end
-          -c, --comment
-            Comment on booked time frame
-          -e, --endtime
-            End time of the booked time frame
           -s, --starttime
             Start time of the booked time frame
+          -e, --endtime
+            End time of the booked time frame
+          -a, --activity
+            Activity id of the bookings activity
+          -c, --comment
+            Comment on booked time frame
+
+    add_break(br)      Add a break to an existing booking
+      Usage: add_break(br) [options]
+        Options:
+        * -b, --booking
+            Booking id of the booking to end
+        * -s, --starts-at
+            Insert break at the given time
+          -l, --length
+            Length of the break
+            Default: 30 minutes
 
     list_bookings(lb)      List all bookings of a day
       Usage: list_bookings(lb) [options]
         Options:
           -d, --day
-            Optional day for bookings
+            Optional day for bookings, either a iso date format or -<days>
             Default: <today>
 
     hour_analysis(ha)      Run an hour analysis for a month
@@ -104,7 +122,7 @@ Usage: ptm [options] [command] [command options]
       Usage: project_analysis(pa) [options]
         Options:
           -d, --day
-            Day for project analysis
+            Day for project analysis, either a iso date format or -<days>
           -m, --month
             Month for the hour analysis
             Default: <current month>
