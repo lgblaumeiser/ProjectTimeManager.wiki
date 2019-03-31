@@ -27,110 +27,166 @@ The HTML overview app shows the booking data of the selected day and runs the pr
 > Usage: ptm [options] [command] [command options]
 >   Options:
 >     -h, --help
->
+> 
 >   Commands:
 >     add_activity(aa)      Define a new activity for bookings
 >       Usage: add_activity(aa) [options]
 >         Options:
->         * -i, --identifier
->             Project identifier of the activity
 >         * -n, --name
->             Name of the new activity
->
+>             Name of the activity
+>         * -i, --project-id
+>             Project identifier
+>         * -s, --project-sub-id
+>             Project sub activity
+> 
 >     change_activity(ca)      Change an existing activity for bookings
 >       Usage: change_activity(ca) [options]
 >         Options:
 >         * -a, --activity
 >             Id of activity to change
->           -i, --identifier
->             Change the project identifier of the activity
->           -n, --name
->             New name of the activity
 >           --hidden
 >             Hide the activity
+>           -n, --name
+>             New name of the activity
+>           -i, --project-id
+>             Change the project id
+>           -s, --project-sub-id
+>             Change the project sub id
 >           --visible
 >             Make activity visible, if hidden
->
+> 
 >     list_activities(la)      List all activities available
->       Usage: list_activities(la)
->
+>       Usage: list_activities(la) [options]
+>         Options:
+>           --hidden
+>             Show hidden activities
+> 
+>     register_user(ru)      Register a new user
+>       Usage: register_user(ru) [options]
+>         Options:
+>         * -a, --answer
+>             Answer for question on password reset
+>         * -e, --email
+>             Email address of new user
+>         * -p, --password
+>             Password of new user
+>         * -q, --question
+>             Question for password reset of new user
+>         * -u, --username
+>             Username of new user
+> 
+>     set_user(se)      Set the user to be used in cli and store it encrypted in local config
+>       Usage: set_user(se) [options]
+>         Options:
+>         * -p, --password
+>             Password of the user
+>         * -u, --username
+>             Username of the user
+> 
+>     change_password(cp)      Change the password of the currently set local user in backend 
+>       Usage: change_password(cp) [options]
+>         Options:
+>         * -p, --password
+>             New Password of the user
+> 
+>     reset_password(rp)      Reset the password for a user and set it locally
+>       Usage: reset_password(rp) [options]
+>        Options:
+>         * -a, --answer
+>             Answer for question on password reset
+>         * -u, --username
+>             Username of the user
+> 
+>     delete_user      Delete the currently set user
+>       Usage: delete_user [options]
+>         Options:
+>         * --confirm
+>             Explicitely requested, since action deletes all user data
+> 
+>     show_user(su)      Show user data for the currently set local user
+>       Usage: show_user(su)
+> 
 >     add_booking(ab)      Add a new booking
 >       Usage: add_booking(ab) [options]
 >         Options:
->           -d, --day
->             Optional day for booking, either a iso date format or -<days>
->             Default: <today>
->           -u, --user
->             User for which time frame is booked
->             Default: <current user>
 >         * -a, --activity
 >             Activity id of the bookings activity
->         * -s, --starttime
->             Start time of the booked time frame
->           -e, --endtime
->             End time of the booked time frame
 >           -c, --comment
 >             Comment on booked time frame
->
+>           -d, --day
+>             Optional day for booking, either a iso date format or -<days>
+>           -e, --endtime
+>             End time of the booked time frame
+>         * -s, --starttime
+>             Start time of the booked time frame
+> 
 >     delete_booking(db)      Delete an existing booking
 >       Usage: delete_booking(db) [options]
 >         Options:
 >         * -b, --booking
->             Booking id of the booking to end
->
+>            Booking id of the booking to end
+> 
 >     change_booking(cb)      Changes properties of an existing booking
 >       Usage: change_booking(cb) [options]
 >         Options:
->         * -b, --booking
->             Booking id of the booking to end
->           -s, --starttime
->             Start time of the booked time frame
->           -e, --endtime
->             End time of the booked time frame
 >           -a, --activity
 >             Activity id of the bookings activity
+>         * -b, --booking
+>             Booking id of the booking to end
 >           -c, --comment
 >             Comment on booked time frame
->
+>           -e, --endtime
+>             End time of the booked time frame
+>           -s, --starttime
+>             Start time of the booked time frame
+> 
 >     add_break(br)      Add a break to an existing booking
 >       Usage: add_break(br) [options]
 >         Options:
 >         * -b, --booking
 >             Booking id of the booking to end
+>           -l, --length
+>             Length of the break, default is 30 minutes
 >         * -s, --starts-at
 >             Insert break at the given time
->           -l, --length
->             Length of the break
->             Default: 30 minutes
->
+> 
 >     list_bookings(lb)      List all bookings of a day
 >       Usage: list_bookings(lb) [options]
 >         Options:
 >           -d, --day
 >             Optional day for bookings, either a iso date format or -<days>
->             Default: <today>
 >
 >     hour_analysis(ha)      Run an hour analysis for a month
 >       Usage: hour_analysis(ha) [options]
 >         Options:
 >           -m, --month
->             Optional day for booking
->             Default: <current month>
+>             Month for the hour analysis
 >           -w, --week
->             Day in week for project analysis
->
->     project_analysis(pa)      Run an projects anaylsis for a month or a day
->       Usage: project_analysis(pa) [options]
+>             Day in week for hour analysis
+> 
+>     activities_analysis(ac)      Run an analysis activities to hours, separated for all single activities for a month or a day
+>       Usage: activities_analysis(ac) [options]
+>         Options:
+>           -d, --day
+>             Day for activity analysis, either a iso date format or -<days>
+>           -m, --month
+>             Month for the activity analysis
+>           -w, --week
+>             Day in week for activity analysis
+> 
+>     projects_analysis(pa)      Run an analysis projects to hours for all 
+>             projects aggregating activities with same project id
+>       Usage: projects_analysis(pa) [options]
 >         Options:
 >           -d, --day
 >             Day for project analysis, either a iso date format or -<days>
 >           -m, --month
->             Month for the hour analysis
->             Default: <current month>
+>             Month for the project analysis
 >           -w, --week
 >             Day in week for project analysis
->
->     backend      Boot the backend, requires an existing docker-compose installation in version 1.22.0 or higher
+> 
+>     backend      Boot the backend, requires an existing docker-compose 
+>             installation in version 1.22.0 or higher
 >       Usage: backend [options]
 >         Options:
 >           --start
@@ -140,17 +196,17 @@ The HTML overview app shows the booking data of the selected day and runs the pr
 >           --stop
 >             Stop the backend
 >
->     backup      backup all bookings and activities into zip file
+>     backup      Backup all bookings, activities and users into zip file
 >       Usage: backup [options]
 >         Options:
 >         * -z, --zipfile
 >             Name of zipfile to store the data
->
->     restore      backup all bookings and activities into zip file
+> 
+>     restore      restore a backup from a zip file
 >       Usage: restore [options]
 >         Options:
 >         * -z, --zipfile
 >             Name of zipfile to store the data
->
->     licenses      show license information for cli and backend
+> 
+>     licenses      Show license information for cli and backend
 >       Usage: licenses
