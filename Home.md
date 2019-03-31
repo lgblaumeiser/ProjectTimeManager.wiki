@@ -12,10 +12,9 @@
 ## Installation
 
 * Prerequisite: You need a docker and docker-compose installed in a quite recent version
-* Download the ptm_1.4.zip file from the release page above and unzip it to a folder
+* Download the ptm_1.5.zip file from the release page above and unzip it to a folder
 * Go inside the folder and run the install.sh script, the script will copy the files to an installation folder, and, if selected, restores the data using the restore feature
 * You need to re-source your shell, to ensure all variables are reset properly
-* Since Version 1.4, the command line interface requires a Java 9+ installed, because methods are used that came with this version
 
 ## The HTML overview app
 
