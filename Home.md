@@ -9,11 +9,12 @@
 * [Version 1.4](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1.4) - 2019-01-02
 * [Version 1.5](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1.5) - 2019-03-31
 * [Version 1.5.1](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1.5.1) - 2019-04-07
+* [Version 1.5.2](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1.5.2) - 2019-05-01
 
 ## Installation
 
 * Prerequisite: You need a docker and docker-compose installed in a quite recent version
-* Download the ptm_1.5.zip file from the release page above and unzip it to a folder
+* Download the ptm_1.5.2.zip file from the release page above and unzip it to a folder
 * Go inside the folder and run the install.sh script, the script will copy the files to an installation folder, and, if selected, restores the data using the restore feature
 * You need to re-source your shell, to ensure all variables are reset properly
 
@@ -33,26 +34,30 @@ The HTML overview app shows the booking data of the selected day and runs the pr
 >     add_activity(aa)      Define a new activity for bookings
 >       Usage: add_activity(aa) [options]
 >         Options:
->         * -n, --name
->             Name of the activity
->         * -i, --project-id
+>         * -pn, --project-name
+>             Name of the overall project
+>         * -pi, --project-id
 >             Project identifier
->         * -s, --project-sub-id
->             Project sub activity
+>         * -an, --activity-name
+>             Name of the activity
+>         * -ai, --activity-id
+>             Activity id
 > 
 >     change_activity(ca)      Change an existing activity for bookings
 >       Usage: change_activity(ca) [options]
 >         Options:
 >         * -a, --activity
 >             Id of activity to change
+>           -pn, --project-name
+>             Change the name of the overall project
+>           -pi, --project-id
+>             Change the project id
+>           -an, --activity-name
+>             Change the name of the activity
+>           -ai, --activity-id
+>             Change the activity id
 >           --hidden
 >             Hide the activity
->           -n, --name
->             New name of the activity
->           -i, --project-id
->             Change the project id
->           -s, --project-sub-id
->             Change the project sub id
 >           --visible
 >             Make activity visible, if hidden
 > 
