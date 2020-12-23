@@ -1,4 +1,4 @@
-# Version 1.5.2 - 2020-11-16
+# Version 1.6 - 2020-11-16
 
 Download from: [https://github.com/lgblaumeiser/ProjectTimeManager/releases/tag/release-1.6](https://github.com/lgblaumeiser/ProjectTimeManager/releases/tag/release-1.6)
 
