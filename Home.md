@@ -12,6 +12,7 @@
 * [Version 1.5.2](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1.5.2) - 2019-05-01
 * [Version 1.6](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1.6) - 2020-11-16
 * [Version 1.6.1](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1.6.1) - 2020-12-23
+* [Version 1.7](https://github.com/lgblaumeiser/ProjectTimeManager/wiki/Release-1.7) - 2022-03-17
 
 ## Installation
 
